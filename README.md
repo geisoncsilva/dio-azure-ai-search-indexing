@@ -25,7 +25,7 @@ Projeto prático desenvolvido como parte do desafio da **DIO (Digital Innovation
 * Importação dos dados via assistente *Import data* no portal do Azure.
 * Habilitação de recursos de enriquecimento cognitivo (*skillset*) para extrair informações relevantes (como palavras-chave, entidades ou texto de imagens/PDFs).
 
-![Ingestão de dados no Azure AI Search](./images/01-ingestao-dados.png)
+![Ingestão de dados no Azure AI Search](./images/01-ingestao-dados.jpeg)
 
 ### 2. Criação de Índices Inteligentes
 * Definição do esquema do índice (*Index*), escolhendo os campos que seriam:
@@ -36,7 +36,7 @@ Projeto prático desenvolvido como parte do desafio da **DIO (Digital Innovation
   * `Searchable` (pesquisáveis por texto completo)
 * Configuração do indexador (*Indexer*) e execução da primeira varredura para popular o índice.
 
-![Configuração e criação do índice](./images/02-criacao-indice.png)
+![Configuração e criação do índice](./images/02-criacao-indice.jpeg)
 
 ### 3. Exploração Prática com o Search Explorer
 * Execução de consultas simples e avançadas utilizando a sintaxe do Azure AI Search.
